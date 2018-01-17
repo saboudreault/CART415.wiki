@@ -12,9 +12,15 @@ Having spent my WHOLE work week on that, my intervention needed to be simple, wi
 
 # 2. 17/01/18, or the day I had ideas about melancholia and fragility
 
-Came up with two interesting ideas while I was in class for the Light, Camera assignment.
+When brainstorming for ideas, I usually down down in my notepad and scribble some nonsense in connected bubbles and indented lists. But sometimes, I just get in the editor and move things. I fly the camera around, turn off some gameObjects, scale up or down some others... I'd stop as soon as I see something that pique my interest, or make me think of something. It's almost like pattern recognition; while my hands kind of automatically mess with things, my head is empty, or at least receptive, and observant. Two interesting ideas came out of that process.
 
+### The Tiananmen Square face-off
 ![](img/tiananmen.png)
+Came up with this when I made the camera face the tank. The closed-up version of its cannon instantly made it feel more intimidating. To accentuate the feeling, I scaled the tank up and pushed the camera down, as if it was from a human's perspective. At that moment, I instantly associated it to the Tiananmen Square Tank Man picture, where a single man is blocking off a tank column.
+
+How can I make this playable? Do you play as a first person controller who walks up to the tank column? i suppose you should start out of the way so that you actually have to make the decision to intervene... or let the column drive past you. The tanks would stop as they face you. And would keep on marching if you stepped aside.
+
+I also made a night version with headlights on the tank, as they would accentuate the intimidating aspect of the tank. I suppose that sets the tone for the rest of my esperiments: I want the player to look at the tank differently. Not as this cutesy toy but as a machine of destruction. The next ideas is also based on the perception we have of the little tanksy guy.
 
 ![](img/hangar.png)
 
