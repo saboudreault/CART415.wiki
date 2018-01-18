@@ -23,7 +23,7 @@ How can I make this playable? Do you play as a first person controller who walks
 I also made a night version with headlights on the tank, as they would accentuate the intimidating aspect of the tank. I suppose that sets the tone for the rest of my esperiments: I want the player to look at the tank differently. Not as this cutesy toy but as a machine of destruction. The next ideas is also based on the perception we have of the little tanksy guy.
 
 ![](img/hangar.png)
-
+This 
 
 
 
