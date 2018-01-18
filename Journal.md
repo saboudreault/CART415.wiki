@@ -1,6 +1,6 @@
 # 1. 15/01/18, or the day I created (Literal) World of Tanks
 
-![](img/worldoftanks.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/worldoftanks.png)
 
 The first (gameObject) stone has been put, and I now have a shiny TANKS! game in front of me. The tutorial went well, but i was still surprised by the amount of time I had to dedicate to only complete it, which was around 10-12 hours. I went nonetheless through it in good faith, and managed to discover a few good tricks. That's the pro of doing tutorial from the real pros (read: the ones making the engine), you get to do things the _right_ way, so in this frame of mind I don't mind redoing basic stuff like settings up a scene or tinkering with prefabs. You always get better (at least at my intermediate level). The coding part wall well-orchestrated too; leaving the boring bits (variable declaration, etc) already done so that they could delve right into the real subject matter. I did felt like a typing monkey most of the time, but stopped at many parts to make sure I got them right (which might be the reason it took me so long to get through it).
 
