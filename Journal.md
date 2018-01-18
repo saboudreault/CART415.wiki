@@ -15,15 +15,16 @@ Having spent my WHOLE work week on that, my intervention needed to be simple, wi
 When brainstorming for ideas, I usually down down in my notepad and scribble some nonsense in connected bubbles and indented lists. But sometimes, I just get in the editor and move things. I fly the camera around, turn off some gameObjects, scale up or down some others... I'd stop as soon as I see something that pique my interest, or make me think of something. It's almost like pattern recognition; while my hands kind of automatically mess with things, my head is empty, or at least receptive, and observant. Two interesting ideas came out of that process.
 
 ### The Tiananmen Square face-off
-![](img/tiananmen.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/headlights.png)
 Came up with this when I made the camera face the tank. The closed-up version of its cannon instantly made it feel more intimidating. To accentuate the feeling, I scaled the tank up and pushed the camera down, as if it was from a human's perspective. At that moment, I instantly associated it to the Tiananmen Square Tank Man picture, where a single man is blocking off a tank column.
 
 How can I make this playable? Do you play as a first person controller who walks up to the tank column? i suppose you should start out of the way so that you actually have to make the decision to intervene... or let the column drive past you. The tanks would stop as they face you. And would keep on marching if you stepped aside.
 
 I also made a night version with headlights on the tank, as they would accentuate the intimidating aspect of the tank. I suppose that sets the tone for the rest of my esperiments: I want the player to look at the tank differently. Not as this cutesy toy but as a machine of destruction. The next ideas is also based on the perception we have of the little tanksy guy.
 
-![](img/hangar.png)
-This 
+### The tank hangar
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/hangar.png)
+I think the instigator for this scene is Pippin's "white light at the end of the tunnel" idea. More precisely, I was really interested in adding some sort of narrative around the minigame. Like, in his example, what happens _after_. This is a take on what happens _before_. I started parking tanks next to one another, colourless, and it already felt like some pre-match lobby, where players are waiting for the fight. I added walls around, and used a spotlight as the only source of lighting. The spotlight would be flickering as explosions are heard from the outside. After an explosion, the player would have control over a parked tank, and would need to drive it out, and then controls would be locked, until the next explosion, and so on and so forth... This scene also made me think of Portal: on the outside, the immaculate and soulless test chamber but, behind-the-scene, a bleak and desolate environment, with tons of equipment being seemingly wasted for nothing.
 
 
 
