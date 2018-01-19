@@ -14,7 +14,7 @@ Having spent my WHOLE work week on that, my intervention needed to be simple, wi
 
 When brainstorming for ideas, I usually down down in my notepad and scribble some nonsense in connected bubbles and indented lists. But sometimes, I just get in the editor and move things. I fly the camera around, turn off some gameObjects, scale up or down some others... I'd stop as soon as I see something that pique my interest, or make me think of something. It's almost like pattern recognition; while my hands kind of automatically mess with things, my head is empty, or at least receptive, and observant. Two interesting ideas came out of that process.
 
-### The Tiananmen Square face-off
+### The Tiananmen square face-off
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/headlights.png)
 Came up with this when I made the camera face the tank. The closed-up version of its cannon instantly made it feel more intimidating. To accentuate the feeling, I scaled the tank up and pushed the camera down, as if it was from a human's perspective. At that moment, I instantly associated it to the Tiananmen Square Tank Man picture, where a single man is blocking off a tank column.
 
