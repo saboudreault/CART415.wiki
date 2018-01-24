@@ -30,9 +30,44 @@ I think the instigator for this scene is Pippin's "white light at the end of the
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/desert.png)
 "Loneliness" was the objective, here. I suspect a tank surrounded in darkness might be a popular idea in the class, but I was still interested in the execution of it. In this scene, the camera starts centered on the tank. As the tank moves, the camera zooms out and reveal more of the scene. Well, it _would_ reveal the scene if it wasn't unlit like that. However, as the camera zooms out, the tank shrinks, and shrinks, to the point where it is only a blimp on a pitch black canvas. This frenetic exploration, coupled with a slow zoom (and potentially a slow sad piano song) could have a great effect. The small tank is desperate for its opponent, and is looking everywhere, but the world is large and the night is dark and full of----- yeah. I'm especially attracted with how the camera is pacing the narrative (vast world, hopeless search) and that pacing is determined by the player's movement. I should be paying more attention to these potential "player-mapped pacing" moments.
 
+# 4. 24/01/18, or the day I started the final Lights, Camera prototype
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/desert2.png)
 
+So I think I am going for the "searching for red tank" prototype. Right now it consists of:
 
+- a lone green tank, with added headlights
+- lonely green tank goes from left to right, top to bottom, nothing is there
+- as the tank move, camera zooms out
+- as the camera zooms out, a light source is revealed
+- upon investigation, the lonely green tank discovers another tank carcass
 
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/desert2.png)
+
+The "lonely green tank stumbling on a dead old friend" moment is one that I randomly stumbled on, when I was moving the green tank around in the editor view. I think the tank headlights highlighting the dead tank, coupled with the "searching for red tank" title creates a small melancholy bubble, as if the green tank was somehow mourning.
+
+One issue that came up during runtime was that the camera was too far to appreciate the moment. Zomming it in before zooming it out would break the pacing, so I am thinking of juxtaposing two viewports together. I came up with two ideas today:
+
+__#1. Transluscent__
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/camtransluscent.png)
+The two viewports are comletely superposed. I think the visual works since the quasi-entirety of the zoomed out cam is black. It does have some kind of cheesy connotation to it, since theses faded-out images are usually seen in corny memes.
+
+One thing I should try would be to have a different camera angle, so that the zoomed-in image doesn't just feel like an englarded version of the zoomed-out cam. Maybe try lookAt cam too?
+
+__#2. Inset__
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/caminset.png)
+This somewhat less intrusive version shows a 
+
+__Moving forward__
+
+First, some things are missing from the initial idea
+
+- music (was thinking of a slow piano song)
+- soundscape (wind)
+- music to soundscape transition (as the camera zooms out, music fades out and wind fades in)
+- other tank carcasses
+- randomly spawned tank carcasses
+
+Something else I should think about is when the second viewport is displayed. Sam suggested the other day that the image could be display as soon as the scene starts. This _could_ be confusing (depending on the second cam config) but could have an interesting moment where the player eventually connect the dots. Downside to that idea is that it is not scalable to multiple tank carcasses. Or maybe, but would lose its surprise aspect. Gah.
 
 
 
