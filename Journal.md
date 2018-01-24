@@ -41,7 +41,7 @@ So I think I am going for the "searching for red tank" prototype. Right now it c
 - as the camera zooms out, a light source is revealed
 - upon investigation, the lonely green tank discovers another tank carcass
 
-![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/desert2.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/desert3.png)
 
 The "lonely green tank stumbling on a dead old friend" moment is one that I randomly stumbled on, when I was moving the green tank around in the editor view. I think the tank headlights highlighting the dead tank, coupled with the "searching for red tank" title creates a small melancholy bubble, as if the green tank was somehow mourning.
 
