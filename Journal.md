@@ -69,7 +69,18 @@ First, some things are missing from the initial idea
 
 Something else I should think about is when the second viewport is displayed. Sam suggested the other day that the image could be display as soon as the scene starts. This _could_ be confusing (depending on the second cam config) but could have an interesting moment where the player eventually connect the dots. Downside to that idea is that it is not scalable to multiple tank carcasses. Or maybe, but would lose its surprise aspect. Gah.
 
+# 5. 25/01/18, or the day I made my first build
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/desert4.png)
 
+First prototype is done. It obviously need some polish and debug, but all the elements are there. I decided to let go of the idea of a randomized spawn location for the carcass, and allocate my time somewhere else.
+
+I think I've settled on the transluscent cam. Changing its angle got rid of my hesitation. The superposed image is less centered, and gives a better composition (close-up below, larger scene on top). A fadein/out effect for the raw image gameobject would really help also.
+
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/camtransluscent2.png)
+
+I integrated some some to go along with the experience. Again, everything is mapped to whether the tank is moving or now, and I really like the slow crossfade between white noise and melancholic music.
+
+Right now, I don't know what to add. Or what to remove. I like that. Comfy state of mind. I'll leave this on ice for the next few days, try not to think about it, and playtest it on Monday to see where I might want to go next.
 
 
 
