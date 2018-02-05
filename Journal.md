@@ -82,8 +82,17 @@ I integrated some some to go along with the experience. Again, everything is map
 
 Right now, I don't know what to add. Or what to remove. I like that. Comfy state of mind. I'll leave this on ice for the next few days, try not to think about it, and playtest it on Monday to see where I might want to go next.
 
+# 6. 06/02/18, or the day I was done with the first prototype
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/intro1.png)
 
+The build is in, the playtests are done. So far the (little) feedback that I got was positive. Keywords that came out the most were "emotional", "sad", and "like in real life", which was prettttty much my target aesthetics. So that's nice.
 
+The final result is quite polished, visually and conceptually, but I know it could be pushed even further. For the Final version, here's a small todolist to remember:
+
+* add an alpha crossfade to the second screen
+* add a flickering behaviour to the emitter sphere of red tank
+* add a slow flicker to green tank's headlights
+* add a random timer on red tank's destroy script (so that it's dissapearance feels more natural)
 
 
 
