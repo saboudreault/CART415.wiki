@@ -1,1 +1,1 @@
-* [INTERVENTION I](https://github.com/saboudreault/CART415/wiki/Journal)
+* [JOURNAL](https://github.com/saboudreault/CART415/wiki/Journal)
