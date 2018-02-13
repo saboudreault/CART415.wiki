@@ -94,6 +94,19 @@ The final result is quite polished, visually and conceptually, but I know it cou
 * add a slow flicker to green tank's headlights
 * add a random timer on red tank's destroy script (so that it's dissapearance feels more natural)
 
+# 7. 13/02/18, or the day I brainstormed on meds in Amsterdam
+
+This is the first entry of the second intervention on the TANKS! game. I should have written this one a week ago but I basically got sick, recovered, flew to Europe, gave a conference, got sick _again_, so NOW I have enough energy and headspace to write.
+
+When thinking about the intervention, I was first interested in replacing the whole sound folder with contrasting sounds. [This](https://www.youtube.com/watch?v=jwxN8sCIOOE) was my main reference. I first found an interesting library of death metal sounds, for instance. I was interested in flipping the mod of the game into something very rough and noisy, though I don't think this is leading me anywhere. Even if the aesthetics would change, the dynamic of the game would roughly stay the same. I don't think our perception of the game would change neither.
+
+I was then tempted into making some sort of tank piano. Mashing keys on the keyboard, and have coloured tanks light up on different places of the map. It would have resulted in a very static piano game using the TANKS! visuals. I ended up scrapping that idea as well, this time because it changed the nature of the game too much. It was not about a TANKS! game anymore; just a funny way to display the tank meshes in a radically different context.
+
+As I was writing my references, I then thought about the game [Bastion](https://www.youtube.com/watch?v=1AuPF7BXLAk), and its voiceover of the game. The more I think about it, the more I am settling on it. I'm attracted to the idea of making the player feeling self-conscious about every move, and every state of the game.
+
+I could either go e-sport commenting, and being overly enthusiastic about everything, but I think it would be more interesting to have a calmer kind of narration, with every other sound in the mix toned down to focus on my voice. I'd describe the game as it is first, then maybe play with repetition, or underlining the boring/insipid gameplay of the game, then move on to other existential questions, or having some sort of one-way discussion with the player.
+
+I would leave the game intact: i might only switch it to one player only with a couple of AIs, to make things easier to track. So yeah, it would be an interesting occasion to reflect on the TANKS! basic game AND an excuse to get more coding done (so that I can track everything that's happening).
 
 
 
