@@ -95,7 +95,6 @@ The final result is quite polished, visually and conceptually, but I know it cou
 * add a random timer on red tank's destroy script (so that it's dissapearance feels more natural)
 
 # 7. 13/02/18, or the day I brainstormed on meds in Amsterdam
-
 This is the first entry of the second intervention on the TANKS! game. I should have written this one a week ago but I basically got sick, recovered, flew to Europe, gave a conference, got sick _again_, so NOW I have enough energy and headspace to write.
 
 When thinking about the intervention, I was first interested in replacing the whole sound folder with contrasting sounds. [This](https://www.youtube.com/watch?v=jwxN8sCIOOE) was my main reference. I first found an interesting library of death metal sounds, for instance. I was interested in flipping the mod of the game into something very rough and noisy, though I don't think this is leading me anywhere. Even if the aesthetics would change, the dynamic of the game would roughly stay the same. I don't think our perception of the game would change neither.
@@ -109,7 +108,18 @@ I could either go e-sport commenting, and being overly enthusiastic about everyt
 I would leave the game intact: i might only switch it to one player only with a couple of AIs, to make things easier to track. So yeah, it would be an interesting occasion to reflect on the TANKS! basic game AND an excuse to get more coding done (so that I can track everything that's happening).
 
 
+# 8. 17/02/18, or the day I came back to life
+Flu is out, one very good thing behind me. Got back to work yesterday, and spent the day flipping my concept up and down. One constrain was central: __the game should stay intact_. I want to alter the sound to alter our perception and approach to the game, and see how the aesthetics change.
 
+First idea was to narrate what was happening, with everything else silent. The narration would be as if this was fiction, rather than sport. I still think it's a cool idea, but I'm pushing this aside because this implies too much production time.
+
+I'm now rather interested in a variety of changes throughout the same shitty TANKS! game. Play the game, but through different soundscapes that alter the personality of the game. The goal is (I was gonna write "as always) discomfort: make the player ponders about the motive about this game. We're having fun there, but really what is this mimicking? Are we clapping for the wrong reasons? Is this fucking disrespectful to some? Why is it always coming back to violence?
+
+Four soundscapes incoming:
+- Esports. GEE GEEEEEEEEE!!!
+- Warfare
+- Original sounds
+- Spoken word track
 
 
 
