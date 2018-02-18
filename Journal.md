@@ -121,6 +121,19 @@ Four soundscapes incoming:
 - Original sounds
 - Spoken word track
 
+# 8. 18/02/18, or the day I got insecure
+Prototype is now out. For each round, I change the background music of the game. The result is rather simple, but there is something there. I'd say that, for now in my head, the only things missing would be to replace some of the tanks sounds like, for example, the tank's cannon sound in the "real war" soundscape. But that's it, not sure where to go after that.
+
+But this thing revealed a deeper concern.
+
+This prototype differs in the first one in that it is an actual _intervention_. Like, I modify the sound aspect of an already existing game that stays pristine in its original form. But unsurprisingly, as I was submitting my thing, I could see all the other games who were all crazy departures from the originals. Some, if not most, are basically games started from scratch, using _some_ tank assets, that focus on sound. I don't know maybe this is just me being insecure, but the output of both approach differs quite a lot. Or am I just comparing apples and oranges? If it's a question of effort, then there no comparison to be made.
+
+
+
+
+
+
+
 
 
 ***
