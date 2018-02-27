@@ -128,8 +128,19 @@ But this thing revealed a deeper concern.
 
 This prototype differs in the first one in that it is an actual _intervention_. Like, I modify the sound aspect of an already existing game that stays pristine in its original form. But unsurprisingly, as I was submitting my thing, I could see all the other games who were all crazy departures from the originals. Some, if not most, are basically games started from scratch, using _some_ tank assets, that focus on sound. I don't know maybe this is just me being insecure, but the output of both approach differs quite a lot. Or am I just comparing apples and oranges? If it's a question of effort, then there no comparison to be made.
 
+# 9. 26/02/18, or the day I started pimping the sound intervention
+So this is it. Back in Montreal, and the sprinting to get up to date begins. So I think my rough prototype defenitely was a step in an interesting direction, with the notable issue that it was incomplete and I didn't knew where to go next.
 
+The problem with this rough prototype is also one thing that I like very much about it: the game is untouched; only the soundtrack changes. In the final version, I will try to keep it as it is, but add other visuals. My solution would be to go inception style, and to make a game within a game. I would thus not only use sound to change the context, but use different environnements in which the game will be displayed to look at the different ways we can look at it.
 
+I am now going in. The plan is:
+
+- Esports: a low-income bedroom
+- Warfare: a projected image onto a classroom's wall
+- Original sounds: a corporate meeting room
+- Spoken word track: an art gallery
+
+Wish me luck.
 
 
 
