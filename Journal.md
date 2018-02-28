@@ -142,7 +142,12 @@ I am now going in. The plan is:
 
 Wish me luck.
 
+# 10. 26/02/18, or the day I finished the sound thing two days late
+It's in. The integration went quite well, but was much more time-consuming than i thought. The final result somehow has the same vision of the rough prototype; it cycles the same tanks game through a series of different contexts. A seemingly lonesome person watching a tanks championship match on Twitch. A classroom watching a war documentary. A dev meeting doing a build review of the game. A war museum displaying gruesome statistics. What I'm hoping for is that all the themes tie back to violence, either its exposition, or its banalisation.
 
+Playing the tanks game through another screen is easier than I thought. Maybe I'm way too used to play it, but there is something very interesting to have a game inside another game. Have I had more time, I would have upgraded the controls and make the player able to move the camera around, and maybe interact differently with the game (turn it off? change mode?).
+
+Here are the four final rooms.
 
 
 
