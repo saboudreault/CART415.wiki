@@ -149,10 +149,10 @@ Playing the tanks game through another screen is easier than I thought. Maybe I'
 
 Here are the four final rooms.
 
-![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/bedroom.png)
-![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/classroom.png)
-![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/office.png)
-![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/gallery.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/s_bedroom.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/s_classroom.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/s_office.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/s_gallery.png)
 
 # 10. 11/03/18, or the day I made a desert storm
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/walking01.png)
