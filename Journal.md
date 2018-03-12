@@ -155,7 +155,8 @@ Here are the four final rooms.
 ![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/gallery.png)
 
 # 10. 11/03/18, or the day I made a desert storm
-https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/walking01.png
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/walking01.png)
+
 I struggled for SO LONG to find a concept for the 3D object assignment. Wow. This is what happen when you have to be creative while fatigued. I also lost a lot of time trying to embed brutalist architecture onto a game that has nothing to do with it.
 
 This rough final version is rather, like the sound prototype, a shift in perspective. One of the main things that is pissing me off about this tanks game is not its shallow gameplay, but its cartoony depiction of violence. 
