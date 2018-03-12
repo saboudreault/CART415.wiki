@@ -149,6 +149,36 @@ Playing the tanks game through another screen is easier than I thought. Maybe I'
 
 Here are the four final rooms.
 
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/bedroom.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/classroom.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/office.png)
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/gallery.png)
+
+# 10. 11/03/18, or the day I made a desert storm
+https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/walking01.png
+I struggled for SO LONG to find a concept for the 3D object assignment. Wow. This is what happen when you have to be creative while fatigued. I also lost a lot of time trying to embed brutalist architecture onto a game that has nothing to do with it.
+
+This rough final version is rather, like the sound prototype, a shift in perspective. One of the main things that is pissing me off about this tanks game is not its shallow gameplay, but its cartoony depiction of violence. 
+
+It's such an innofensive game, but at the same time it underlines so well our unsensitiveness to violence. And that it's an official tutorial. It reminds me of the Unreal Engine first person game template: you start with a placeholder gun in your hands.
+
+So the point of this intervention is, again, taking the same things that are packages in a cutesy way, and subvert it into something less funny.
+
+This current version is basically a first person controller in the untouched map, with added particles / lighting that give another ambience. I added some still tanks around with a lookat script. I don't know yet why I did this but for now it really gives them a chilling effect.
+
+I'll leave it ambient for now. And playtest it, and see where I want to go next.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
