@@ -169,13 +169,20 @@ This current version is basically a first person controller in the untouched map
 
 I'll leave it ambient for now. And playtest it, and see where I want to go next.
 
+# 11. 13/03/18, or the day I started adding tanks to the dust storm
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/walking02.png)
 
+After making the first version of the first person prototype, I had a long empty moment of me not knowing where to go next. A good tactic of mine in these mentally blank moments is to spawn in the map, and navigate around it.
 
+After a good hour of running around, I started sketching a few other things based on the following rules:
 
+* layout needs to be as untouched as possible
+* tanks will be used as static objects
+* and as always, focus on the melancholia around the tanks
 
+The approach of working on an already existing and "set" landscape is very interesting to me. Traditionally, level designers shape the terrain / objects according to their needs, but in that case it's the opposite: I need to design around something already "existing", as if I was building something on a landscape in real life. This means that composition will never be perfect; the boundaries will be more difficult to show (unless I put actual barriers, which I won't).
 
-
-
+Dioramas are one possible path. Since it's a 3D object assignment, I think having a few setups of re-used objects will be interesting. Something like Braid's books could also be interesting. I'd be sort of a walking trip from a tank to another, each one saying something different. The tanks following the player like stray dogs could also be interesting. Anyway, FLOP is in an hour and I'll get some more fuel for this.
 
 
 
