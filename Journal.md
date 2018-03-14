@@ -184,7 +184,12 @@ The approach of working on an already existing and "set" landscape is very inter
 
 Dioramas are one possible path. Since it's a 3D object assignment, I think having a few setups of re-used objects will be interesting. Something like Braid's books could also be interesting. I'd be sort of a walking trip from a tank to another, each one saying something different. The tanks following the player like stray dogs could also be interesting. Anyway, FLOP is in an hour and I'll get some more fuel for this.
 
+# 12. 14/03/18, or the day after flop
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/walking03.png)
 
+So before trying everything else mentionned above, I'll just go for the main constraint first : stay as relevant to the original game as possible. Now that I captured the aesthetic that I was looking for, I'll integrate the tanks AI and see what happens.
+
+Game idea: a 3-player networked game in which two players play the original TANKS! game, while another player is playing in an adjacent room the first-person version. I can't code this but I like this. Very much.
 
 
 
