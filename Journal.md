@@ -191,6 +191,26 @@ So before trying everything else mentionned above, I'll just go for the main con
 
 Game idea: a 3-player networked game in which two players play the original TANKS! game, while another player is playing in an adjacent room the first-person version. I can't code this but I like this. Very much.
 
+# 13. 15/03/18, or some thoughts about violence.
+
+How used to violence are we, as gamedevs?
+
+Unreal Engine's first person template gives you the most basic ammenities to create a first person game. They took care of adding a default gun, too.
+
+One of Unity's most popular and complete tutorials is a game about tanks destroying each other
+
+You can find it in the most unnocuous spaces, barely there, but at the same time all-emcompassing.
+
+Violence do have a place in games. Answering #notallgames to the WH's "violence in games" video is hurting videogames. Violence has a cathartic potential in games.
+
+I have beef over us being gradually desensitized from it. Or using it sometimes in a sexy and attractive way, like the cool-ass operators in Rainbow Six with fans cosplaying as special force soldiers. Or the default use of "vague middle-eastern" setting used by default, like the tanks game.
+
+I'm tired of this. I'm tired of indirectly representing this world.
+
+
+
+
+
 
 
 
