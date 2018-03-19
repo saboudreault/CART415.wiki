@@ -207,6 +207,22 @@ I have beef over us being gradually desensitized from it. Or using it sometimes 
 
 I'm tired of this. I'm tired of indirectly representing this world.
 
+# 15. 15/03/18, or the final sprint toward the final prototype
+
+Final proto is on the way. i think at this point it's all about cranking up the immersion. It'll be about:
+
+* adding more realistic sounds
+* adding a camera shake
+* add headlights to tanks (from desert map)
+* better explosions
+* more tanks?
+
+Also I need better pacing:
+
+1. empty with distant fighting sounds at first
+2. OMG WAR IS HORRIBLE
+3. ???
+4. Emptiness
 
 
 
