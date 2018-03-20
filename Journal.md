@@ -224,6 +224,13 @@ Also I need better pacing:
 3. ???
 4. Emptiness
 
+# 16. 15/03/18, or TANKS: Grounded Edition
+
+So I'm done. I spent a good amount of the day fighting against the horrible AI, which gave way to way too many comedic situations. That's the issue when you want to make a serious point: any bug fucks your rhetoric up.
+
+I also found out that the calmer the scene was, the better atmosphere it had. I could not make combat scary, so I need to dial down on the bleakness of the environment. I still added one patrolling tank in the map with agressive lights to correlate back to the 3D objects theme, and how the cutesy tank isn't always cutesy.
+
+It definitely is a challenge to design a map in which you cannot control all the parameters, the same way a landscape photographer must deal with the landscape he chose, and use the parameters in his or her control to the best (position, time of day, etc). In my case, lighting, scale, particles and camera were the only things I added / modified, and it gave way to a radically new game.
 
 
 
