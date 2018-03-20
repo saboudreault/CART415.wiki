@@ -203,7 +203,7 @@ You can find it in the most unnocuous spaces, barely there, but at the same time
 
 Violence do have a place in games. Answering #notallgames to the WH's "violence in games" video is hurting videogames. Violence has a cathartic potential in games.
 
-I have beef over us being gradually desensitized from it. Or using it sometimes in a sexy and attractive way, like the cool-ass operators in Rainbow Six with fans cosplaying as special force soldiers. Or the default use of "vague middle-eastern" setting used by default, like the tanks game.
+I have beef over us being gradually desensitized from it. Or using it sometimes in a sexy and attractive way, like the cool-ass operators in Rainbow Six with fans cosplaying as special force soldiers. Or the default use of "vague middle-eastern" setting, like the tanks game.
 
 I'm tired of this. I'm tired of indirectly representing this world.
 
