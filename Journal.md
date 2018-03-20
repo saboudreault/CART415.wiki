@@ -225,6 +225,7 @@ Also I need better pacing:
 4. Emptiness
 
 # 16. 15/03/18, or TANKS: Grounded Edition
+![](https://github.com/saboudreault/CART415/blob/master/Assets/Wiki/grounded.png)
 
 So I'm done. I spent a good amount of the day fighting against the horrible AI, which gave way to way too many comedic situations. That's the issue when you want to make a serious point: any bug fucks your rhetoric up.
 
