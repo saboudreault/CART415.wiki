@@ -233,10 +233,33 @@ I also found out that the calmer the scene was, the better atmosphere it had. I 
 
 It definitely is a challenge to design a map in which you cannot control all the parameters, the same way a landscape photographer must deal with the landscape he chose, and use the parameters in his or her control to the best (position, time of day, etc). In my case, lighting, scale, particles and camera were the only things I added / modified, and it gave way to a radically new game.
 
+# 16. 11/04/18, or some final thoughts
+_note for Pippin: I'll condense the final four entries into this one_
 
+So the experiment is done, the final builds are uploaded, the second year of my BFA is over and I am now done with Concordia University for at least a long time. This game marks the end of that era. I'd say it feels fuzzy on the inside but I just feel pain in my back right now.
 
+While this tanks project got gruesome at many points this winter, I still managed to get a clearer understanding my of vision(tm) and got several intense conversations out of this thing. So for one last time, let's list the things that came out of these three game-essays, and call it a day. Or a year.
 
+## SEARCHING FOR RED TANK
+This first experiment is, I believe, my most successful. I think one of the reasons why is that it feels complete. It has a clear beginning (o shit it's nighttime), a clear -- yet monotone -- progression (this world is huge, this world is empty, a clear breaking point (omg red tank nooooo) and a clear ending (lights off). Well actually, maybe the ending isn't that clear. Is the green tank dead? Did it went off-bounds? Or is this just a cut to black? I think I've made it clear by then that I like games that have ambiguous endings, and having the sond continuing to play while not being able to do anything falls into that category: this kind of conclusion has the potential to make the player wait, and maybe get lost in the poetry / evocativeness of the moment. And that is great.
 
+on a more practical level, the juxtaposed camera has a great effect. I don't think I'd be able to make it work in a lot of situation, but this scene has so much negative space, it was the perfect occasion to try this technique. Mapping the camera zomming out and the audio crossface to the movement of the tank was also a great effect, since it amplified the feeling of being lost; instead of letting the player go in a straight line at first, it forces him/her to run in circles, which is the kind of movement that epitomizes the feeling of being, you know, lost in the middle of the night.
 
+## AN ONTOLOGICAL EXAMINATION
+This project started on a wieeeeeerd note, as I was horribly sick in Amsterdam and past the deadline. I rushed this prototype will little thought beyond it, and ended up cutting 74% of it in the final version. There is however a few interesting thing to take out of that. The title, for once, has a humorous effect that also acknowledge (maybe ironically) that the experience is quite short, to-the-point yet a bit cryptic, and somewhat pretentious (games! art! _what are games?_.
+
+The feeling of playing TANKS is also changed with the absence of sound (that has been replaced by this monotone voice) and the emptiness of the gallery. I think it does push the violence forward, which is maybe trigged by the tank carcasses? Or the voice enumerating deaths? It's still hard for me to tell, but it's much harder to play the game with the lightness of the original one.
+
+## GROUNDED
+This exercise was motivated by its initial constraints: DO NOT TOUCH A THING. It took a while to get it right but, in the end, I only added a few FXs, tweaked the lights, scaled-up the world, added some post-process and that was it, you were walking into an entirely different world. It is a very short experience that can be stretched into a long exploration, depending on the attraction of the player to that emptiness, and bleakness. I always like to see the huge tank slowly crawling from far away, there is something very sad and melancholic about it.
+
+This is the most incomplete game of the whole bunch, I think. And I have this idea for a more complete version: Grounded is a 3-player networked game in which the first two players are playing the original TANKS! game on the same screen. The third player is playing on a different screen (and in a different room?) and plays with a first-person perspective inside the TANKS world.
+
+## TANKS WILL BE TANKS
+This project is, in the end, two things: a formal experiment that not only build a better method of game-making, but also make specific reflection on specific tools of game development (camera, lights, sounds, 3D objects) as well as made me learn more about remixing things, and making games out of already existing stuff.
+
+It also turned out to be a very interesting conversation on everything that orbits around violence: death, grief, isolation, loneliness, memory and melancholy. I've whined to much about violence in games, and making games that pokes that really does feel good, and actually add something meaningful to the conversation.
+
+Looking forward, I think I'd actually like to use the TANKS! template elsewhere. Maybe in jams, maybe in workshops, maybe in other projects. This game still has a huge remixing potential, and I feel like the potential commentaries about its violence have yet to be discovered.
 
 ***
